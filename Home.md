@@ -9,42 +9,33 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
 3. #### Add the conda-forge channel:#
    ``conda config --add channels conda-forge``
 
-
-
-
-1) 
-
-2) 
-
-3) 
-
-4) Install the optional conda developer tools
+4. ####  Install the optional conda developer tools
 
     `conda install conda-build`
 
-4) Create a pymdwizard environment:
+5. #### Create a pymdwizard environment:
    _conda create --name pymdwizard python=3.5 pyqt=5.6.0_
 
-5) Activate this environment:
+6. ####  Activate this environment:
     activate pymdwizard
 
-6) Install git:
+7. ####  Install git:
     _conda install git_
 
-7) CD to the directory you want to install the actual wizard in:
+8. ####  CD to the directory you want to install the actual wizard in:
     *cd c:\projects*
 
-8) clone our pymdwizard project:
+9. ####  clone our pymdwizard project:
     _git clone https://github.com/talbertc-usgs/fort-pymdwizard.git_
 
-9) CD into our project folder:
+10. ####  CD into our project folder:
     _cd fort-pymdwizard_
 
-10) Install the rest of our requirements:
+11. ####  Install the rest of our requirements:
     _conda install --yes --file requirements.txt_
 
-11) add our git folder to the pythonpath:
+12. #### Add our git folder to the pythonpath:
     _conda develop C:\projects\fort-pymdwizard_
 
-12) Launch the Wizard:
+13. #### Launch the Wizard:
     _python pymdwizard\gui\MainWindow.py_
