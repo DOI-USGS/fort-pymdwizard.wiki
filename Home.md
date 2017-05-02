@@ -9,6 +9,9 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
 3) Add the conda-forge channel:cd
    _conda config --add channels conda-forge_
 
+3.5) Install the optional conda developer tools 
+    _conda install conda-build_
+
 4) Create a pymdwizard environment:
    _conda create --name pymdwizard python=3.5 pyqt=5.6.0_
 
@@ -30,7 +33,8 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
 10) Install the rest of our requirements:
     _conda install --yes --file requirements.txt_
 
-11) (there might be a more elegant way to accomplish this)
+11) add our git folder to the pythonpath:
+    _conda develop C:\projects\fort-pymdwizard_
 
-11) Launch the Wizard:
+12) Launch the Wizard:
     _python pymdwizard\gui\MainWindow.py_
