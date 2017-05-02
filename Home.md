@@ -32,7 +32,7 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
     _conda install git_
 
 7) CD to the directory you want to install the actual wizard in:
-    *cd c:\projects
+    *cd c:\projects*
 
 8) clone our pymdwizard project:
     _git clone https://github.com/talbertc-usgs/fort-pymdwizard.git_
