@@ -1,0 +1,36 @@
+Welcome to the fort-pymdwizard wiki!
+
+Instructions for installing pymdwizard from source (on Windows).  These are intended for someone with at least a basic familiarity with Python, Python installations, and perhaps GIT.
+
+1) Install Anaconda or Miniconda (https://www.continuum.io/downloads or https://conda.io/miniconda.html).  While the code is 2-3 compatible I would recommend installing the Python 3 version (64x), as 2.7 is being phased out.
+
+2) Open the Anaconda command window
+
+3) Add the conda-forge channel:cd
+   _conda config --add channels conda-forge_
+
+4) Create a pymdwizard environment:
+   _conda create --name pymdwizard python=3.5 pyqt=5.6.0_
+
+5) Activate this environment:
+    _activate pymdwizard_
+
+6) Install git:
+    _conda install git_
+
+7) CD to the directory you want to install the actual wizard in:
+    _cd c:\projects_
+
+8) clone our pymdwizard project:
+    _git clone https://github.com/talbertc-usgs/fort-pymdwizard.git_
+
+9) CD into our project folder:
+    _cd fort-pymdwizard_
+
+10) Install the rest of our requirements:
+    _conda install --yes --file requirements.txt_
+
+11) (there might be a more elegant way to accomplish this)
+
+11) Launch the Wizard:
+    _python pymdwizard\gui\MainWindow.py_
