@@ -4,9 +4,9 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
 
 1. #### Install Anaconda or Miniconda (https://www.continuum.io/downloads or https://conda.io/miniconda.html).  While the code is 2-3 compatible I would recommend installing the Python 3 version (64x), as 2.7 is being phased out.
 
-2. #Open the Anaconda command window#
+2. #### Open the Anaconda command window
 
-3. #Add the conda-forge channel:#
+3. #### Add the conda-forge channel:#
    ``conda config --add channels conda-forge``
 
 
