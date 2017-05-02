@@ -7,7 +7,7 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
 2. Open the Anaconda command window
 
 3. Add the conda-forge channel:
-   <p>conda config --add channels conda-forge</p>
+   <p>`conda config --add channels conda-forge`</p>
 
 
 
