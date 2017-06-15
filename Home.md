@@ -1,2 +1,4 @@
-Welcome to the fort-pymdwizard wiki!
+Welcome to the USGS Metadata Wizard Wiki
+
+
 
