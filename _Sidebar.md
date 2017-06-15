@@ -7,6 +7,8 @@
 
 [[Installing from Source]]
 
+[[Reporting Bugs and Enhancement Ideas]]
+
 [[Getting Software Updates]]
 
 # Usage
@@ -27,6 +29,8 @@
 [[Changing Your Template]]
 
 [[Opening Jupyter Notebook for scripting]]
+
+[[Contributing]]
 
 
 
