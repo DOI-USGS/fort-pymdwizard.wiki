@@ -4,7 +4,7 @@
 
 [[Pooling tests]]
 
-# Running a test
+# Installation
 [[Local test]]
 
 [[Remote test]]
