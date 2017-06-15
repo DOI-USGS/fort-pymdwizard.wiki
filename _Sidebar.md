@@ -1,18 +1,30 @@
 [[Quick Start]]
 
-[[Test_create tool]]
-
-[[Pooling tests]]
-
 # Installation
-[[Local test]]
+[[Windows Installer]]
 
-[[Remote test]]
+[[Installing ArcMap Toolbox]]
 
-[[Sample rate]]
+[[Installing from Source]]
 
-# Other
+[[Getting Software Updates]]
 
-[[Analysis and diagnostics]]
+# Usage
 
-[[Troubleshooting]]
+[[Creating a New Metadata Record]]
+
+[[Validating and Previewing a Record]]
+
+[[Autogenerating Spatial and Attribute Information from Data]]
+
+[[Generating a Taxonomic Information Section]]
+
+[[Metadata Hints and Best Practices]]
+
+# Advanced Usage
+[[Changing Your Template]]
+
+[[Opening Jupyter Notebook for scripting]]
+
+
+
