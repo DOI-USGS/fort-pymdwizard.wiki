@@ -15,7 +15,9 @@
 
 [[Validating and Previewing a Record]]
 
-[[Autogenerating Spatial and Attribute Information from Data]]
+[[Autogenerating Spatial Content from Data]]
+
+[[Autogenerating Entity and Attribute Content from Data]]
 
 [[Generating a Taxonomic Information Section]]
 
