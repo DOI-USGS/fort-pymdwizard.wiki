@@ -1,4 +1,4 @@
-[[XML specification]]
+[[Quick Start]]
 
 [[Test_create tool]]
 
