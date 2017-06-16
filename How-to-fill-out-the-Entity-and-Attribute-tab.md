@@ -14,15 +14,15 @@ Given the diversity of data that can be described in a single Entity and attribu
 The data are fully described in a data dictionary or other document that can be referenced in this record.
 > Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
 ***
-## Data described elsewhere
-The data are fully described in a data dictionary or other document that can be referenced in this record.
-> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+## Data in proprietary/complex format
+The data are in a proprietary format (Genbank format data), organized in a complex but non-tabular format (folder with individual files that adhere to a naming convention), or are easily described (A photo scan of a historic map)
+> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of the data format, naming conventions, or contents
 ***
-## Data described elsewhere
-The data are fully described in a data dictionary or other document that can be referenced in this record.
-> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+## Single tabular dataset
+The data are tabular in nature (CSV, shapefile attribute table, Excel worksheet) and in a ‘tidy format’ where each variable forms a column, each observation forms a row, and each observational unit forms a table
+> 4)	On the ‘Detailed’ tab click the ‘Browse to Dataset’ button on the left and navigate to your data file. Appropriate content will be extracted from your file to fill the form.  Sequentially fill out each of the columns on the right, by providing a definition of what’s in that column.  For each column also providethe Column Contents which will be one of: Enumerated (Categorical/Factor data for which a definition will need to be provided for each unique value in the column.  Range for numeric data, a min, max, and the units will be required, Codeset for when the values can be obtained from a definitive source which is specified, and Unrepresentable for every other case where you must provide a free text description of how to interpret the values in this column.
 ***
-## Data described elsewhere
-The data are fully described in a data dictionary or other document that can be referenced in this record.
-> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+## Multiple tabular datasets
+The data consists of multiple distinct tabular datasets, for example several related CSVs or multiple sheets in an Excel workbook.
+> Click the ‘Add Detailed‘ button below to add additional Detailed tabs, so that you have one tab for each distinct dataset (CSV, sheet).  For each one follow the instructions in the previous item.  Consider also filling out the Overview section with information that describes the relationships between the distinct tabular datasets.
 ***
