@@ -20,10 +20,11 @@ The data are in a proprietary format (Genbank format data), organized in a compl
 ***
 ## Single tabular dataset
 The data are tabular in nature (CSV, shapefile attribute table, Excel worksheet) and in a ‘tidy format’ where each variable forms a column, each observation forms a row, and each observational unit forms a table
-> On the ‘Detailed’ tab click the ‘Browse to Dataset’ button on the left and navigate to your data file. Appropriate content will be extracted from your file to fill the form.  Sequentially fill out each of the columns on the right, by providing a definition of what’s in that column.  For each column also provide the Column Contents which will be one of: 1) Enumerated (Categorical/Factor data for which a definition will need to be provided for each unique value in the column.  
-2) Range for numeric data, a min, max, and the units will be required
-3) Codeset for when the values can be obtained from a definitive source which is specified
-4) Unrepresentable for every other case where you must provide a free text description of how to interpret the values in this column.
+> On the ‘Detailed’ tab click the ‘Browse to Dataset’ button on the left and navigate to your data file. Appropriate content will be extracted from your file to fill the form.  Sequentially fill out each of the columns on the right, by providing a definition of what’s in that column.  For each column also provide the Column Contents which will be one of: 
+> 1) Enumerated (Categorical/Factor data for which a definition will need to be provided for each unique value in the column.  
+> 2) Range for numeric data, a min, max, and the units will be required
+> 3) Codeset for when the values can be obtained from a definitive source which is specified
+> 4) Unrepresentable for every other case where you must provide a free text description of how to interpret the values in this column.
 ***
 ## Multiple tabular datasets
 The data consists of multiple distinct tabular datasets, for example several related CSVs or multiple sheets in an Excel workbook.
