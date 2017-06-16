@@ -13,3 +13,16 @@ Given the diversity of data that can be described in a single Entity and attribu
 ## Data described elsewhere
 The data are fully described in a data dictionary or other document that can be referenced in this record.
 > Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+***
+## Data described elsewhere
+The data are fully described in a data dictionary or other document that can be referenced in this record.
+> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+***
+## Data described elsewhere
+The data are fully described in a data dictionary or other document that can be referenced in this record.
+> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+***
+## Data described elsewhere
+The data are fully described in a data dictionary or other document that can be referenced in this record.
+> Leave the ‘Detailed’ tab empty but fill out the ‘Overview’ with a description of where one can obtain the appropriate data dictionary or other document.  Make sure that the document being referenced is going to be persistent and easily available to all users of this data.  If there is some question about this, consider including a copy of the data dictionary with this data/metadata.
+***
