@@ -15,10 +15,10 @@ Instructions for installing pymdwizard from source (on Windows).  These are inte
    _conda create --name pymdwizard python=3.5 pyqt=5.6.0_
 
 6. ####  Activate this environment:
-(on Windows)
-    activate pymdwizard  
-(on Linux, Mac)
-    source activate pymdwizard
+_(on Windows)_
+    `activate pymdwizard  `
+_(on Linux, Mac)_
+    `source activate pymdwizard`
 
 7. ####  Install git:
     _conda install git_
