@@ -7,7 +7,7 @@ This tools facilitates a robust Entity and Attribute generation by auto-populati
 
 ***
 
-
+***
 #### Given the diversity of data that can be described in a single Entity and attribute metadata section, here are some options for how to fill out this section:
 
 ## Data described elsewhere
