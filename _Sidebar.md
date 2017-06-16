@@ -19,7 +19,7 @@
 
 [[Autogenerating Spatial Content from Data]]
 
-[[Autogenerating Entity and Attribute Content from Data]]
+[[How to fill out the Entity and Attribute tab]]
 
 [[Generating a Taxonomic Information Section]]
 
