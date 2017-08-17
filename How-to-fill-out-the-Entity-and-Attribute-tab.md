@@ -1,5 +1,5 @@
 
-**The Entity and Attribute section is one of the most useful sections for data re-use**.  It allows users to unambiguously determine the appropriate way to interpret the data.  Include are items such as what units the data are in, measurement resolution, what abbreviations stand for, and where you could look up the categorical values used.  
+**The Entity and Attribute section is one of the most useful sections for data re-use**.  It allows users to unambiguously determine the appropriate way to interpret the data.  Included are items such as what units the data are in, measurement resolution, what abbreviations stand for, and where you could look up the categorical values used.  
 
 ***
 
