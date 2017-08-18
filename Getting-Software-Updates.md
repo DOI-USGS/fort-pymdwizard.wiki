@@ -2,7 +2,12 @@ The Metadata Wizard is setup to easily download and install updates directly fro
 
 **To update the application click 'Update' in the 'Advanced' menu item at the top of the application.**  A message box will pop up notifying you of the result of update.  If an update was made, you'll need to restart the application to see it.
 
-
-
+<br><br>
+<br><br>
 #### _Technical note:_
-Updates are made using simple git commands to **fetch** and **merge** the master branch from this GitHub repository.  The commands to execute this operation are stored in a file called "update_wizard.bat" in the application's install folder.  Other issues that might prevent this update from working are changed files in the local installation directory, internet connectivity issues, firewalls, etc.  Users with knowledge of GIT can troubleshoot these problems directly in the projects GIT repository.
+Updates are made using simple git commands to **fetch** and **merge** the master branch from this GitHub repository.  The commands to execute this operation are stored in a file called "update_wizard.bat" in the application's install folder.  Other issues that might prevent this update from working include:
+* Edited or otherwise changed files in the local installation directory (merge conflict)
+* Internet connectivity issues
+* Firewalls or other security measures
+
+Users with knowledge of GIT can troubleshoot these problems directly in the project's GIT repository.
