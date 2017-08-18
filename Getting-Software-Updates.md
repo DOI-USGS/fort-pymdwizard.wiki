@@ -1,0 +1,7 @@
+The Metadata Wizard is setup to easily download and install updates directly from this GitHub repository.  For this to work the application must be installed in a location that the current user has write access to.  If the application was installed with elevated or admin privileges (i.e. in the "C:\program files" directory) this will not work unless the application is  being run with elevated privileges when updating.
+
+To update the application click 'Update' in the 'Advanced' menu item at the top of the application.  A message box will pop up notifying you of the result of update.  If an update was made, you'll need to restart the application to see it.
+
+
+_Technical note:_
+Updates are made using simple git commands to **fetch** and **merge** the master branch from this GitHub repository.  The commands to execute this operation are stored in a file called "update_wizard.bat" in the application's install folder.  Other issues that might prevent this update from working are changed files in the local installation directory, internet connectivity issues, firewalls, etc.  Users with knowledge of GIT can troubleshoot these problems directly in the projects GIT repository.
