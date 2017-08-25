@@ -1,7 +1,7 @@
 [[Quick Start]]
 
 # Installation
-[[Windows Installer]]
+[[Windows Installation]]
 
 [[Installing ArcMap Toolbox]]
 
