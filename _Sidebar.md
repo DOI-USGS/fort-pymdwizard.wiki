@@ -15,7 +15,7 @@
 
 [[Creating a New Metadata Record]]
 
-[[Validating and Previewing a Record]]
+[[Validating a Record]]
 
 [[Autogenerating Spatial Content from Data]]
 
