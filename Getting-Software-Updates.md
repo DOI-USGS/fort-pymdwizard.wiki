@@ -1,7 +1,7 @@
 The Metadata Wizard is setup to easily download and install updates directly from this GitHub repository.  For this to work the application must be installed in a location that the current user has write access to.  If the application was installed with elevated or admin privileges (i.e. in the "C:\program files" directory) this will not work unless the application is  being run with elevated privileges when updating.
 
 **To update the application click 'Update' in the 'Advanced' menu item at the top of the application.**  A message box will pop up notifying you of the result of update.  If an update was made, you'll need to restart the application to see it.
-
+![](https://github.com/usgs/fort-pymdwizard/blob/master/docs/update.png)
 <br><br>
 <br><br>
 #### _Technical note:_
