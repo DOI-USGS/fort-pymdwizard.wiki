@@ -1,6 +1,6 @@
 Submitting Issues or Enhancement Ideas
 ------------------------------------
-_Before submitting an issue please make sure you application is up to date by following the simple steps_ [here].
+_Before submitting an issue please make sure you application is up to date by following the simple steps_ [here][1].
 
 If you encounter any problems while using the Metadata Wizard or have ideas for how to improve the application please submit them as issues directly to this GitHub repository's [issues page][1].
 
