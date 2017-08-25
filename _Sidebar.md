@@ -15,13 +15,15 @@
 
 [[Creating a New Metadata Record]]
 
-[[Validating a Record]]
-
 [[Autogenerating Spatial Content from Data]]
 
 [[How to fill out the Entity and Attribute tab]]
 
 [[Generating a Taxonomic Information Section]]
+
+[[Previewing a Record]]
+
+[[Validating a Record]]
 
 [[Metadata Hints and Best Practices]]
 
