@@ -25,8 +25,6 @@
 
 [[Validating a Record]]
 
-[[Metadata Hints and Best Practices]]
-
 # Advanced Usage
 [[Changing Your Template]]
 
