@@ -13,7 +13,7 @@
 
 # Usage
 
-[[Creating a New Metadata Record]]
+[[File Management, New, Open, Save, Save as....]]
 
 [[Autogenerating Spatial Content from Data]]
 
