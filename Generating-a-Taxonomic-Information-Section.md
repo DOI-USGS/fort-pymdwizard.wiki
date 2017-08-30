@@ -10,7 +10,6 @@ To add a Taxonomy section to a record select 'Yes' to expand the Taxonomy box on
 Within the Metadata Wizard it is intended that users will be auto-generating a Taxonomy Section using the built in tool which pulls data from webservices hosted by the [Integrated Taxonomic Information System (ITIS)](https://www.itis.gov/)
 
 To launch the Taxonomy builder click the button 'Add Items from ITIS' 
-![](https://github.com/usgs/fort-pymdwizard/blob/master/docs/launch_taxonomy_builder.png)
 
 
 A form for searching and selecting taxonomic items to include in the record will pop up:
