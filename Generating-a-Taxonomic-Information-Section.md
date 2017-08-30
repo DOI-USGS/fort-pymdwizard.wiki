@@ -14,7 +14,7 @@ To launch the Taxonomy builder click the button 'Add Items from ITIS'
 
 
 A form for searching and selecting taxonomic items to include in the record will pop up:
-![](taxonomy_builder.png)
+![](C:\Projects\pymdwizard\docs\taxonomy_builder.png)
 1. Start by entering a scientific or common name into the 'Search Term' box. The term used can be from any level of the scientific heirarchy (order, family, species, sub-species, etc.).  
 2. Make sure that 'Search Type' either 'Scientific Name' or 'Common Name' matches the term used.
 3. Click 'Search ITIS' to get a list of search results which will be displayed below.
