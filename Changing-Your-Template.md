@@ -8,6 +8,9 @@ The default template record used by the Metadata Wizard is part of the standard 
 3. Save this record.
 4. In the top menu bar click Advanced->Template->Browse to new template, and navigate to the xml file saved above.
 
+![](https://github.com/usgs/fort-pymdwizard/blob/master/docs/BrowseToTemplate.png)
+<br><br>
+<br><br>
 BrowseToTemplate.png
 
-The template selected will remain active after closing and reopening the application.  If at any time you want to revert to the original Metadata Wizard template click the Advanced->Template->Restore Built-in item.  The current temple file name will be displayed at the top of the Advanced->Template menu,
+The template selected will remain active after closing and reopening the application.  If at any time you want to revert to the original Metadata Wizard template click the Advanced -> Template -> Restore Built-in item.  The current temple file name will be displayed at the top of the Advanced -> Template menu,
