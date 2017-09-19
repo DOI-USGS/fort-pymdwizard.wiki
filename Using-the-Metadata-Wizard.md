@@ -1,3 +1,4 @@
+## Sections
 The Metadata Wizard is set up as set of forms/tabs you'll enter information into about your data set.  These sections are broken down categorically into sections that roughly correspond to the sections in an FGDC metadata record. 
 
 * **Identification** : _What the data is, who created it, associated publications, when it was created, etc._
