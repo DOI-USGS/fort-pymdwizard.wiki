@@ -15,7 +15,7 @@
 
 [[File Management, New, Open, Save, Save as....]]
 
-[[Autogenerating Spatial Content from Data]]
+[[Spatial Content]]
 
 [[How to fill out the Entity and Attribute tab]]
 
