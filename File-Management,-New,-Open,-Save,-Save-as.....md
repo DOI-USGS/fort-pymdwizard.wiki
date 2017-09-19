@@ -2,7 +2,7 @@ The Extensible Markup Language (XML) file format is the only currently supported
 
 Within the Metadata Wizard XML files can be created, opened, saved, or saved as a new name using a dropdown file menu similar to many desktop applications.  In the file browser window that pops up for these functions only files with a .xml extension will be visible.
 
-When first getting started making metadata click the File -> New option and navigate to a directory wher you want to save metadata output.  This will create a new .xml with the content contained in the default metadata template as well as the current date in the metadata date element.  See <<...>> for more information about updating your template to streamline future metadata creation.
+When first getting started making metadata click the File -> New option and navigate to a directory wher you want to save metadata output.  This will create a new .xml with the content contained in the default metadata template as well as the current date in the metadata date element.  See [Changing-Your-Template](https://github.com/usgs/fort-pymdwizard/wiki/Changing-Your-Template) for more information about updating your template to streamline future metadata creation.
 
 If you would like to modify or extend an existing record click File -> Open and browse to a local .xml file. Make sure to click File -> Save as... if you want to save the output to a new file.
 
