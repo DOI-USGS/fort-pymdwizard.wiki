@@ -1,5 +1,3 @@
-[[Quick Start]]
-
 # Installation
 [[Windows Installation]]
 
@@ -14,6 +12,8 @@
 # Usage
 
 [[File Management, New, Open, Save, Save as....]]
+
+[[Using the Metadata Wizard]]
 
 [[Spatial Content]]
 
